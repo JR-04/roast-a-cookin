@@ -1,0 +1,45 @@
+{
+  "id": "chicken-chorizo-orzo",
+  "title": "Slowcooker Creamy Chicken & Chorizo Orzo",
+  "category": "Slow Cooker",
+  "order": 10,
+  "tagline": "Pasta meets risotto, sun-dried tomato, spinach",
+  "blurb": "Creamy orzo with chicken, sun-dried tomato and chorizo: a crossover between pasta and a risotto vibe. A summer twist on a favourite slowcooker pasta.",
+  "facts": [
+    { "label": "Serves", "value": "4–5" },
+    { "label": "Slow cook", "value": "High 2–3 hrs, or low double" },
+    { "label": "Then", "value": "50 mins with the orzo" }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "**3** chicken breasts",
+        "**2 tbsp** red pesto",
+        "**100g** cooked chorizo",
+        "**A handful** of sundried tomatoes",
+        "**1 tbsp** basil or mixed herbs",
+        "**4** garlic cloves",
+        "**100ml** chicken stock, plus **700ml** for the pasta",
+        "**230g** dry orzo",
+        "**200ml** double cream",
+        "**A handful** of spinach or basil",
+        "Sweet peppers",
+        "Salt and pepper",
+        "Parmesan, to top *(optional)*"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Method",
+      "steps": [
+        "Cook the **100g chorizo** briefly for **1 minute**.",
+        "Add to the slowcooker with the **3 chicken breasts**, **2 tbsp red pesto**, **a handful of sundried tomatoes**, **4 garlic cloves**, **1 tbsp basil or mixed herbs**, **100ml of stock** and salt and pepper.",
+        "Cook on **high for 2–3 hours**, or **low for double that**.",
+        "Add in **230g dry orzo**, **700ml of stock** and the peppers. Cook for a further **50 minutes**.",
+        "Stir in the **handful of spinach or basil** and the **200ml double cream**, and top with Parmesan if you like."
+      ]
+    }
+  ],
+  "credit": "Adapted from Bored of Lunch"
+}

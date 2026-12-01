@@ -1,0 +1,54 @@
+{
+  "id": "leek-potato-soup",
+  "title": "Leek & Potato Soup",
+  "category": "Soups",
+  "order": 9,
+  "tagline": "Dairy-free, olive-oil creamy, with croutons",
+  "blurb": "Maybe not technically a vichyssoise, because the cream is left out. Plenty of olive oil emulsifies into a smooth, creamy soup and lets the vegetables shine.",
+  "facts": [
+    { "label": "Croutons", "value": "160°C, 15–20 mins" },
+    { "label": "Simmer", "value": "30 mins" },
+    { "label": "Top with", "value": "Croutons & radicchio" }
+  ],
+  "ingredients": [
+    {
+      "group": "For the soup",
+      "items": [
+        "**70g** pancetta, cut into lardons",
+        "**2** leeks, whites and tender greens only, thinly sliced",
+        "**2** white onions, thinly sliced",
+        "**5–6** cloves of garlic, thinly sliced",
+        "**3–4** medium potatoes, unpeeled and thinly sliced",
+        "**150–200ml** white wine",
+        "Chicken stock",
+        "Olive oil (lots)"
+      ]
+    },
+    {
+      "group": "To season & serve",
+      "items": [
+        "White pepper, MSG, salt, sumac, nutmeg",
+        "Radicchio or parsley (chopped)",
+        "**1–2** slices of bread, for croutons",
+        "Lemon juice, for the radicchio"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Method",
+      "steps": [
+        "**Croutons.** Dice the **1–2 slices of bread** into **2 cm cubes**, season generously with olive oil and salt, and bake at **160°C** until golden brown, about **15–20 minutes**.",
+        "**Render the pancetta.** Put a large pot over a low heat and render the **70g pancetta** for **10–15 minutes** until crisp. There should be a lot of fat left in the pot. While it renders, prep the rest of your mise en place.",
+        "**Soften the veg.** Remove the pancetta and reserve. Add the **2 sliced leeks** and **2 sliced white onions** with a generous amount of olive oil and a big pinch of salt. Cook over a medium-low heat for **15–20 minutes**, until softened but with no colour.",
+        "**Garlic and potatoes.** Add the **5–6 sliced garlic cloves** and cook **3–4 minutes**. Add the **3–4 sliced potatoes** and cook **5 more minutes**.",
+        "**Wine.** Add the **150–200ml white wine**, turn up the heat to medium and reduce nearly completely.",
+        "**Simmer.** Add enough chicken stock to just barely cover the vegetables. Bring to a gentle simmer, add a lid or a cartouche, and cook for **30 minutes**.",
+        "**Blend.** Blend the soup on high, pass it through a fine mesh strainer, and season with salt, MSG, white pepper and nutmeg.",
+        "**Radicchio.** Sauté the radicchio quickly over a high heat in olive oil, seasoning with a little salt and lemon juice.",
+        "**Serve.** Plate the soup and top with the croutons, sautéed radicchio, olive oil, sumac and chopped parsley."
+      ]
+    }
+  ],
+  "credit": "Adapted from @tahini_dirtbag"
+}

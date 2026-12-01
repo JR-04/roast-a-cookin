@@ -1,0 +1,51 @@
+{
+  "id": "fire-roasted-corn-salad",
+  "title": "Creamy Fire Roasted Corn Salad",
+  "category": "Salsas & Dips",
+  "order": 14,
+  "tagline": "Charred corn, parmesan, lime sour cream dressing",
+  "blurb": "Charred sweet corn in a tangy sour cream and mayo dressing with lime, garlic and tajin. Addictive, and endlessly tweakable.",
+  "facts": [
+    { "label": "Cook", "value": "None needed" },
+    { "label": "Measures", "value": "To taste" }
+  ],
+  "ingredients": [
+    {
+      "group": "For the salad",
+      "items": [
+        "Fire roasted corn",
+        "Freshly grated parmesan",
+        "Red onion or shallot",
+        "Coriander",
+        "Jalapeño"
+      ]
+    },
+    {
+      "group": "For the dressing",
+      "items": [
+        "Equal parts sour cream & mayo",
+        "The juice of an entire lime",
+        "Fresh grated garlic",
+        "Salt, pepper, paprika and tajin"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "title": "Good to know",
+      "text": "There are no precise measurements: everything is to taste and off vibes, so feel free to tweak.",
+      "place": "after-ingredients"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Method",
+      "steps": [
+        "**Dress.** Mix **equal parts sour cream and mayo** with the **juice of 1 lime**, **grated garlic**, salt, pepper, paprika and tajin.",
+        "**Toss.** Fold the fire roasted corn, parmesan, onion, coriander and jalapeño through the dressing.",
+        "**Taste & adjust.** Add more of anything you fancy and serve."
+      ]
+    }
+  ],
+  "credit": "Adapted from Kristina King on TikTok"
+}

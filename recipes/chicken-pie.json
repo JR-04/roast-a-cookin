@@ -1,0 +1,87 @@
+{
+  "id": "chicken-pie",
+  "title": "Chicken Pie",
+  "category": "Pies & Bakes",
+  "order": 1,
+  "tagline": "Chicken & chorizo, puff pastry lid",
+  "blurb": "Homemade chicken and chorizo pie with a creamy gravy filling and a puff pastry lid.",
+  "facts": [
+    { "label": "Oven", "value": "180°C fan" },
+    { "label": "Start with", "value": "A poached whole chicken" }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "**1** whole poached chicken, in its cooking water with veg",
+        "cooked veg (from the frying pan)",
+        "chorizo, prepared",
+        "fresh parsley, chopped",
+        "**3 tbsp** butter",
+        "**3 tbsp** plain flour",
+        "reserved chicken stock",
+        "**1 big tbsp** crème fraîche",
+        "**¼ slice** lemon, for the juice, plus a little zest",
+        "**1 tsp** garlic granules",
+        "**A sprinkle** dried thyme",
+        "salt, pepper, and a small pinch of MSG",
+        "puff pastry",
+        "**1** egg, for egg wash"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Prep",
+      "steps": [
+        "Preheat the oven to **180°C fan**.",
+        "Take the **1 whole poached chicken** out of the water.",
+        "Strain the stock into a large container. **Don't throw it away!**",
+        "Discard the veg from the stock.",
+        "Pull all the meat off the chicken and put it in a large bowl.",
+        "Add the veg from the frying pan to the bowl and combine with the chicken."
+      ],
+      "note": { "title": "Tip", "text": "Keep any leftover stock to freeze for next time." }
+    },
+    {
+      "heading": "Make the sauce",
+      "steps": [
+        "Melt **3 tbsp butter** in a pan until almost melted.",
+        "Add **3 tbsp plain flour** and whisk until combined and gloopy.",
+        "Add the stock one ladle at a time, whisking until fully combined each time.",
+        "Keep going until the pan is **⅓ full**, then reduce on medium heat, whisking the whole time, until it's a medium-thick gravy.",
+        "Turn the heat to low but keep whisking.",
+        {
+          "text": "Add:",
+          "list": [
+            "**a big pinch** of salt",
+            "**plenty** of pepper",
+            "**1 big tbsp** crème fraîche",
+            "juice of **¼ lemon slice** and a small bit of zest",
+            "**1 tsp** garlic granules",
+            "**a sprinkle** of dried thyme",
+            "**a small pinch** of MSG"
+          ]
+        },
+        "Whisk until combined."
+      ]
+    },
+    {
+      "heading": "Make the filling",
+      "steps": [
+        "Add the chicken and veg mix to the sauce.",
+        "Add the chorizo and chopped parsley (already prepared) and combine. **This is your pie filling.**",
+        "Tip it into a roasting dish."
+      ]
+    },
+    {
+      "heading": "Top & bake",
+      "steps": [
+        "Cut the puff pastry so it covers the top completely, with no filling showing.",
+        "Whisk **1 egg** thoroughly and brush it over the pastry with a pastry brush.",
+        "Stab the pastry **3 times** with a knife, equally spaced.",
+        "Bake until the pastry is puffy and nicely browned."
+      ]
+    }
+  ],
+  "credit": "Adapted from @tahini_dirtbag"
+}

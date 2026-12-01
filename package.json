@@ -1,0 +1,22 @@
+{
+  "name": "roast-a-cookin",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Let's get this Roast a-cookin'! A recipe app for the phone, built from recipe files in recipes/.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "check": "node scripts/check.mjs",
+    "build": "node scripts/check.mjs && vite build",
+    "prototype": "node scripts/check.mjs && vite build --mode prototype",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  },
+  "dependencies": {
+    "@fontsource/oswald": "^5.3.0",
+    "@fontsource/source-serif-4": "^5.3.1"
+  }
+}

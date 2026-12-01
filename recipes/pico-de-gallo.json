@@ -1,0 +1,37 @@
+{
+  "id": "pico-de-gallo",
+  "title": "Pico de Gallo",
+  "category": "Salsas & Dips",
+  "order": 12,
+  "tagline": "Vine tomato, chilli, lime, coriander",
+  "blurb": "Diced vine tomato, rinsed white onion, chilli, coriander and lime, left to marinate so the flavours meld and intensify.",
+  "facts": [
+    { "label": "Yields", "value": "1 quart" },
+    { "label": "Marinate", "value": "About 30 mins" }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "**6** vine tomatoes, deseeded and small dice",
+        "**1** whole medium white onion, small dice *(rinsed under cold water to mellow the flavour)*",
+        "**45g** coriander, chiffonade",
+        "Juice of **1** lime, rolled first",
+        "**2** chilli peppers, stemmed and minced",
+        "**5g** Diamond Crystal kosher salt",
+        "Chiltepín chilli powder *(optional, for garnish)*"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Method",
+      "steps": [
+        "**Combine** the **6 diced vine tomatoes**, **1 diced white onion**, **45g coriander**, the juice of **1 lime**, **2 minced chilli peppers** and **5g kosher salt** in an appropriately sized container.",
+        "**Marinate.** Mix thoroughly and let the salsa marinate for about **30 minutes**. This allows the flavours to meld and intensify.",
+        "**Taste** and adjust as needed. Want more lime? A little extra salt? Go for it!",
+        "**Serve.** Sprinkle with chiltepín chilli powder before serving, if you’re feeling spicy."
+      ]
+    }
+  ],
+  "credit": "Adapted from jonathanzaragoza.com"
+}

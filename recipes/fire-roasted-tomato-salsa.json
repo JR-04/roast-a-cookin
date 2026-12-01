@@ -1,0 +1,39 @@
+{
+  "id": "fire-roasted-tomato-salsa",
+  "title": "Fire Roasted Tomato Salsa",
+  "category": "Salsas & Dips",
+  "order": 13,
+  "tagline": "Grilled tomatoes, charred chillies and garlic",
+  "blurb": "Grilled tomatoes blended with chillies, garlic and onion charred on a hot comal. Smooth or rustic, warm or at room temperature.",
+  "facts": [
+    { "label": "Yield", "value": "1 quart" },
+    { "label": "Grill tomatoes", "value": "≈ 15 mins" },
+    { "label": "Roast aromatics", "value": "≈ 10 mins" }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "**1,150 g** heirloom tomatoes *(≈ 2½ lb)*",
+        "**70 g** banana peppers, whole *(≈ 2 peppers)*",
+        "**23 g** fresh chiltepin chillies, whole *(≈ 1⅓ tbsp)*",
+        "**50 g** garlic, whole in its paper *(≈ ⅔ bulb)*",
+        "**50 g** white onion, quartered *(≈ ⅓ large onion)*",
+        "**10 g** jalapeño peppers, whole *(≈ ⅔ small pepper)*",
+        "**5 g** Diamond Crystal kosher salt *(≈ 1 tsp)*",
+        "**3 g** chicken bouillon *(optional, ≈ ⅔ tsp)*"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Method",
+      "steps": [
+        "**Grill the tomatoes.** Preheat the grill to high. Place the **1,150 g tomatoes** on a baking tray and grill for **≈ 15 minutes**, flipping halfway, until blackened and tender. Cool and peel off the skins.",
+        "**Roast the aromatics.** On a hot comal or cast-iron pan, roast the **70 g banana peppers**, **23 g chiltepin chillies**, **10 g jalapeños**, **50 g garlic** (still in paper) and **50 g onion** until blackened and soft, **≈ 10 minutes**. Cool, peel the garlic and stem the chillies.",
+        "**Blend it up.** Add everything to a blender with the **5 g salt** and **3 g bouillon** (if using). Blend to your preferred texture: smooth or rustic.",
+        "**Taste & adjust.** Add more salt if needed and serve warm or at room temperature."
+      ]
+    }
+  ],
+  "credit": "Adapted from jonathanzaragoza.com, scaled down by a third"
+}

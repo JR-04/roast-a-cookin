@@ -1,0 +1,44 @@
+{
+  "id": "creamy-beef-rigatoni",
+  "title": "Creamy Beef Rigatoni",
+  "category": "Weeknight Suppers",
+  "order": 8,
+  "tagline": "Beef mince, smoky tomato, mascarpone, parmesan",
+  "blurb": "Beef mince in a smoky tomato sauce, finished with mascarpone, parmesan and parsley and tossed through rigatoni.",
+  "facts": [
+    { "label": "Pasta", "value": "400 g" },
+    { "label": "Simmer", "value": "10 mins" }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "**400g** pasta, rigatoni",
+        "**1** onion, diced",
+        "**500g** minced beef",
+        "**4** garlic cloves, minced",
+        "**1 tbsp** smoked paprika",
+        "**1 tbsp** tomato purée",
+        "**1 x 400g** tin of chopped tomatoes",
+        "**150ml** beef stock",
+        "**150g** mascarpone",
+        "**40g** Parmesan, grated, plus extra for serving",
+        "**10g** parsley, chopped"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Method",
+      "steps": [
+        "**Brown the beef.** Cook the **500g minced beef** until browned.",
+        "**Soften the onion.** Add the **1 diced onion** and cook until soft.",
+        "**Garlic and paprika.** Add the **4 minced garlic cloves** and **1 tbsp smoked paprika** and cook for **30 seconds**.",
+        "**Tomato purée.** Stir in the **1 tbsp tomato purée** and cook for **1 minute**.",
+        "**Simmer.** Add the **1 x 400g tin** of chopped tomatoes and **150ml beef stock** and simmer for **10 minutes**. Cook the **400g rigatoni** while it simmers.",
+        "**Finish the sauce.** Add the **150g mascarpone**, **40g grated Parmesan** and **10g chopped parsley** and mix through.",
+        "**Combine.** Add the cooked pasta and mix through.",
+        "**Serve** with Parmesan on top."
+      ]
+    }
+  ]
+}

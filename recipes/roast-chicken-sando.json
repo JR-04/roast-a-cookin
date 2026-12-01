@@ -1,0 +1,51 @@
+{
+  "id": "roast-chicken-sando",
+  "title": "Very Good Roast Chicken Sando",
+  "category": "Sandos",
+  "order": 2,
+  "tagline": "Sourdough baguette, no cooking",
+  "blurb": "Creamy, tangy chicken salad with chives on a sourdough baguette, with a light layer of pesto and shredded butterhead lettuce.",
+  "facts": [
+    { "label": "Serves", "value": "2" },
+    { "label": "Cook", "value": "None needed" }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "**1** sourdough baguette",
+        "**300g** roast chicken, shredded",
+        "**1 tsp** mustard",
+        "**2 tbsp** mayo, for the chicken",
+        "**2 tbsp** crème fraîche",
+        "**2 tbsp** red onion, finely diced",
+        "**1 tbsp** chives, chopped",
+        "**1 tsp** lemon juice",
+        "**¼ tsp** salt, and ¼ tsp pepper",
+        "**1 cup** butterhead lettuce, shredded",
+        "**1 tbsp** pesto (light)",
+        "**1 tbsp** mayo, for the bread",
+        "*Optional:* fried crispy chicken skin from the roasted chicken, if you have some, as a topping"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "title": "Good to know",
+      "text": "The original note listed ingredients without amounts, so the quantities here are estimates. Adjust to taste.",
+      "place": "after-ingredients"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Method",
+      "sublabel": "No cooking",
+      "steps": [
+        "**Make the chicken salad.** Mix the **1 tsp mustard**, **2 tbsp mayo**, **2 tbsp crème fraîche**, **2 tbsp red onion**, **1 tbsp chives** and **1 tsp lemon juice** in a bowl. Fold in the **300g shredded roast chicken** and season with **¼ tsp salt** and **¼ tsp pepper**.",
+        "**Prep the lettuce.** Shred the **1 cup butterhead lettuce** finely so it layers neatly and doesn't slide out.",
+        "**Prep the bread.** Cut the **1 sourdough baguette** into sando lengths and slice open. Spread **1 tbsp mayo** on one side and a light layer of **1 tbsp pesto** on the other.",
+        "**Assemble.** Pile on the chicken salad, top with the lettuce, close and cut in half."
+      ]
+    }
+  ],
+  "credit": "Adapted from @tahini_dirtbag"
+}

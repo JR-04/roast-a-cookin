@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-prototype/
+*.log
+.DS_Store
+.claude/settings.local.json
+# The original single-file cookbook prototype: kept on this computer only, not published
+recipe-book.reference.html
+original-brief.md

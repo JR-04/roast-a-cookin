@@ -1,0 +1,92 @@
+{
+  "id": "glasgow-morning-rolls",
+  "title": "Well-Fired Glasgow Morning Rolls",
+  "category": "Bakery",
+  "order": 3,
+  "tagline": "Overnight rest, charred top",
+  "blurb": "Soft, airy rolls with a crisp, deliberately charred top. A slow overnight rest in the fridge builds the flavour; a coat of coarse rice flour and a blast under the grill gives the classic dark crust.",
+  "facts": [
+    { "label": "Makes", "value": "9 rolls" },
+    { "label": "Hands-on", "value": "About 1½ hrs" },
+    { "label": "Rest", "value": "Overnight" },
+    { "label": "Bake", "value": "240°C, ~20 mins" }
+  ],
+  "timeline": [
+    { "label": "Day 1", "text": "Mix, fold every 15 mins for an hour, rise, then fridge." },
+    { "label": "Overnight", "text": "Slow rest in the fridge." },
+    { "label": "Day 2", "text": "Shape, prove until doubled, bake." }
+  ],
+  "ingredients": [
+    {
+      "group": "For the rolls",
+      "items": [
+        "**600g** strong white bread flour",
+        "**400ml** water *(or 250ml buttermilk + 150ml water)*",
+        "**35g** lard",
+        "**12g** salt",
+        "**12g** sugar",
+        "**7g** instant yeast (1 sachet)",
+        "**Plenty** coarse rice flour, for rolling & dusting",
+        "**A little** oil, for the tub and tray"
+      ]
+    }
+  ],
+  "kit": [
+    "Large mixing bowl",
+    "Bowl of cold water",
+    "Oiled tub or bowl with a lid",
+    "Baking tray, about 23 × 30 × 5cm",
+    "Kitchen scales",
+    "Cooling rack"
+  ],
+  "sections": [
+    {
+      "heading": "Day 1",
+      "sublabel": "Make the dough",
+      "steps": [
+        "**Wake up the yeast.** Stir **7g yeast** and **1 tsp of the sugar** into the **400ml water** (or buttermilk and water mix). Set aside.",
+        "**Rub in the lard.** In a large bowl, mix **600g flour**, **12g salt** and the **rest of the sugar**. Add **35g lard** and rub it in with your fingertips until it looks like breadcrumbs.",
+        {
+          "text": "**Mix the dough.** Make a well in the middle and pour in the yeasty water. Stir with a spatula, then finish mixing by hand. It will be wet and sticky. Cover and leave **15 minutes**.",
+          "aside": "Got a stand mixer? You can knead in it from this point instead of steps 4–5."
+        },
+        {
+          "text": "**Stretch and fold, 4 rounds.** Keep a bowl of cold water nearby. Wet your hand, grab one side of the dough, stretch it up and fold it over the top. Repeat on all **4 sides**, then flip the whole dough over. Cover and rest **15 minutes**.",
+          "ticks": { "label": "Tick off:", "count": 4, "text": "smoother and stretchier each time" }
+        },
+        "**Coil fold.** Wet both hands, lift the dough from the middle and let it stretch down, then fold it over itself. Do this a **couple of times** until it forms a smooth, cohesive ball.",
+        "**First rise, then chill.** Put the dough in an oiled tub or bowl, cover, and leave until **doubled in size**. Then put it in the fridge **overnight**."
+      ]
+    },
+    {
+      "heading": "Day 2",
+      "sublabel": "Shape & bake",
+      "steps": [
+        "**Divide.** Tip the dough onto a lightly floured worktop. With floured hands, fold it over once, weigh it, and cut into **9 equal pieces** (about **118g each**, or judge by eye). Use only a little flour: you want it slightly tacky so it grips the worktop.",
+        "**Shape.** For each piece, fold the edges into the centre, turn it over, and roll it into a ball under your cupped hand. Roll each ball all over in **coarse rice flour**.",
+        "**Into the tray.** Oil the tray and dust it well with rice flour. Lay the rolls in a **3 × 3 grid**, evenly spaced.",
+        "**Second rise.** Cover and leave until **doubled in size**. They'll be touching each other. Meanwhile, preheat the oven to **240°C**.",
+        {
+          "text": "**Bake.**",
+          "stages": [
+            { "value": "8 mins", "text": "at 240°C, normal setting" },
+            { "value": "10 mins", "text": "switch to top heat only" },
+            { "value": "Grill", "text": "until the tops are as charred as you like", "dark": true }
+          ],
+          "aside": "Standard fan oven: **240°C fan for 15–18 minutes**, then finish under the grill for the char."
+        },
+        "**Cool.** Move the rolls to a rack to cool. Split, fill with your favourite morning roll order, and enjoy."
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "title": "Good to know",
+      "text": [
+        "The dough is meant to be wet and sticky, so resist adding extra flour. Wet hands stop it sticking to you.",
+        "Every oven differs: keep an eye on the tops during the grill stage and stop when they're as dark as you like."
+      ]
+    }
+  ],
+  "credit": "Adapted from a recipe by Ali Stoner."
+}

@@ -1,0 +1,43 @@
+{
+  "id": "cheeseburger-pasta",
+  "title": "Cheeseburger Pasta",
+  "category": "Weeknight Suppers",
+  "order": 6,
+  "tagline": "One pan, eyeballed, plenty of cheese",
+  "blurb": "A one-pan beef and pasta dinner built on mustard, ketchup, pickle juice and a lot of cheese. Most things are eyeballed, or to taste.",
+  "facts": [
+    { "label": "Cook in", "value": "One large pan" },
+    { "label": "Quantities", "value": "Eyeballed, to taste" }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "**750g** beef mince *(or beef and pork)*",
+        "Salt and pepper",
+        "Mustard",
+        "Ketchup",
+        "Pickle juice",
+        "Garlic salt",
+        "**A healthy squirt** of tomato purée",
+        "Beef broth or stock, enough to cover",
+        "Pasta *(eyeball it)*",
+        "Water",
+        "Grated cheese, **copious amounts**"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Method",
+      "steps": [
+        "**Brown the mince.** Cook the **750g beef mince** in a large pan until brown, **not grey**. Smoosh it into the pan and let it brown on one side, leaving fond on the pan, then mix to get the best flavour.",
+        "**Season** with a little salt and pepper.",
+        "**Build the sauce.** Once cooked, remove the excess fat, then add the **mustard**, **ketchup**, **pickle juice**, **garlic salt** and a healthy squirt of **tomato purée**. Mix well.",
+        "**Simmer.** Add beef broth or stock to cover and bring to a simmer.",
+        "**Add the pasta.** Eyeball it; really not sure how much.",
+        "**Absorb.** Add some water, cover and simmer on low until the water is absorbed.",
+        "**Finish.** Add copious amounts of grated cheese and mix."
+      ]
+    }
+  ]
+}

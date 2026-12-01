@@ -1,0 +1,77 @@
+{
+  "id": "butter-chicken-mac-n-cheese",
+  "title": "Butter Chicken Mac N’ Cheese",
+  "category": "Slow Cooker",
+  "order": 11,
+  "tagline": "High protein, made for meal prep",
+  "blurb": "High protein and made for meal prep: there’s no reason to be meal prepping plain chicken and rice.",
+  "facts": [
+    { "label": "Makes", "value": "10" },
+    { "label": "Slow cook", "value": "High 2–3 hrs, or low 3–4 hrs" },
+    { "label": "Per serving", "value": "545 kcal · 42g protein" },
+    { "label": "Carbs & fat", "value": "58g · 17g" }
+  ],
+  "ingredients": [
+    {
+      "group": "Slow cooker base",
+      "items": [
+        "**900g (32oz)** chicken breast, diced",
+        "**2** onions, sautéed until browned",
+        "**30g (2 tbsp)** tomato purée",
+        "**30g (2 tbsp)** garlic paste",
+        "**15g (1 tbsp)** ginger paste",
+        "**30g (2 tbsp)** butter",
+        "**400g (14oz)** blended fire-roasted tomatoes *(tinned)*",
+        "**15g (1 tbsp)** sugar or zero-cal sweetener"
+      ]
+    },
+    {
+      "group": "Spice blend",
+      "items": [
+        "**2 tbsp** paprika",
+        "**1 tbsp** chilli powder",
+        "**1 tbsp** spicy curry powder",
+        "**2 tsp** cumin",
+        "**1 tbsp** salt",
+        "Dash of black pepper"
+      ]
+    },
+    {
+      "group": "Pasta & finish",
+      "items": [
+        "**672g** shell pasta, cooked to 50% of box time",
+        "**1 cup** pasta water",
+        "**400g** plain 0% Greek yoghurt *(FAGE brand)*",
+        "**120g** 1/3 fat cream cheese",
+        "Chopped coriander and spring onions",
+        "**227g** extra mature cheddar",
+        "**80g** reduced fat mozzarella",
+        "**1 tsp** garam masala"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Method",
+      "steps": [
+        {
+          "text": "**Load the slow cooker.** Add the **900g diced chicken**, **2 sautéed onions**, **30g tomato purée**, **30g garlic paste**, **15g ginger paste**, **400g fire-roasted tomatoes** (tinned tomatoes), **30g butter** and **15g sugar**, plus the spice blend:",
+          "list": [
+            "**2 tbsp** paprika",
+            "**1 tbsp** chilli powder",
+            "**1 tbsp** spicy curry powder",
+            "**2 tsp** cumin",
+            "**1 tbsp** salt",
+            "**a dash** of black pepper"
+          ]
+        },
+        "**Slow cook.** Cook on **high for 2–3 hours**, or **low for 3–4 hours**.",
+        "**Stir in the creamy bits.** Once the slow cooker is done, add the **400g Greek yoghurt**, **120g cream cheese**, chopped **coriander** and **spring onions** and mix well.",
+        "**Pasta and cheese.** Add the **672g half-cooked shell pasta** and **1 tsp garam masala**, then **1 cup of pasta water** and the cheese (**227g extra mature cheddar** and **80g mozzarella**).",
+        "**Finish.** One final mix, cover and leave on **high for 10–15 minutes**.",
+        "**Serve.**"
+      ]
+    }
+  ],
+  "credit": "Adapted from Stealth Health Life"
+}

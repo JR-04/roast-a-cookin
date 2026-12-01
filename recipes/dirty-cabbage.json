@@ -1,0 +1,63 @@
+{
+  "id": "dirty-cabbage",
+  "title": "Dirty Cabbage with Ground Pork, Rice & Chili Crisp",
+  "category": "Weeknight Suppers",
+  "order": 5,
+  "tagline": "Crispy pork, chili crisp, day-old rice",
+  "blurb": "Crispy browned pork, soft cabbage and day-old rice tossed with soy, sesame and plenty of chili crisp. Fast, flexible, and exactly the throw-it-in-a-pan dinner you want on a weeknight.",
+  "photo": "images/dirty-cabbage.jpg",
+  "photoAlt": "Dirty cabbage with pork mince, rice and chili crisp, plated with sesame seeds and spring onion",
+  "facts": [
+    { "label": "Serves", "value": "4 to 6" },
+    { "label": "Prep", "value": "10 mins" },
+    { "label": "Cook", "value": "20 mins" }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "**1 small** green cabbage, about 1½ pounds, thinly sliced",
+        "**½ bunch** spring onions, thinly sliced, whites and greens separated",
+        "**4** garlic cloves, finely grated or minced",
+        "**1 tbsp** finely grated fresh ginger",
+        "**1 tbsp** neutral oil",
+        "**500g** pork mince, or beef, turkey or chicken mince",
+        "**2 tbsp** soy sauce, plus more to taste",
+        "**1 tbsp** oyster sauce, optional",
+        "**1 tbsp** rice vinegar (or lime juice)",
+        "**2 tsp** toasted sesame oil, plus more to taste and for serving",
+        "**½ tsp** ground white pepper",
+        "**2 tbsp** chili crisp, plus more to taste and for serving",
+        "**1 tbsp** sriracha, optional, plus more to taste",
+        "**1½ to 2 cups** cooked day-old white rice",
+        "**1 to 2 tsp** sesame seeds, plus more for serving"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Method",
+      "steps": [
+        "Heat the **1 tbsp neutral oil** in a large frying pan over **medium-high** heat. Add the **500g pork mince** and press it into an even layer. Cook undisturbed for **5 minutes**, or until deeply browned on the bottom, then flip, break it up, and continue cooking for another **2 to 3 minutes**.",
+        "Reduce the heat to medium. Add the **spring onion whites** (from the **½ bunch**), the **4 garlic cloves** and the **1 tbsp grated ginger**. Cook, stirring, for about **1 minute**, until fragrant.",
+        "Add the **1 small sliced cabbage**, **2 tbsp soy sauce**, **1 tbsp oyster sauce** if using, **1 tbsp rice vinegar**, **2 tsp sesame oil**, **½ tsp white pepper** and **2 tbsp chili crisp**. Toss well to combine, then cover and cook for **4 to 5 minutes**, stirring once or twice, until the cabbage is tender but still has a little bite.",
+        "Add the **1½ to 2 cups day-old rice** and **1 tbsp sriracha**, if using, and toss everything together. Cook for another **2 to 3 minutes**, until the rice is heated through and everything is well coated.",
+        "Taste and adjust as needed with more soy sauce, rice vinegar, chili crisp, sriracha or sesame oil. Turn the heat off, then stir in the spring onion tops, **1 to 2 tsp sesame seeds** and an extra drizzle of sesame oil, if needed.",
+        "Divide among bowls and garnish with more spring onions, sesame seeds, chili crisp and sesame oil, as desired."
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "title": "Good to great",
+      "sublabel": "Tips",
+      "items": [
+        "**Really brown the pork.** Let it sit undisturbed long enough to develop a crust before breaking it up. Those crispy bits add a ton of flavour.",
+        "**Don't overcook the cabbage.** You want it softened but still with some texture. Letting it catch a little colour in the pan is even better.",
+        "**Use day-old rice if you have it.** It's drier, so it fries into the mixture instead of turning soft or mushy.",
+        "**Taste before serving.** More soy for salt, rice vinegar or lime for acidity, sriracha or chili crisp for heat.",
+        "**Use what you have.** Swap the rice vinegar for lime juice, use sriracha instead of chili crisp, leave out the rice or swap it for chopped wonton wrappers. A couple of scrambled eggs lean even more into the fried rice angle."
+      ]
+    }
+  ],
+  "credit": "Adapted from heresyourbite.substack.com"
+}

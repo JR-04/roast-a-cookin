@@ -1,0 +1,58 @@
+{
+  "id": "creamy-garlic-chicken",
+  "title": "Creamy Garlic Chicken",
+  "category": "Weeknight Suppers",
+  "order": 4,
+  "tagline": "Spiced thighs in a parmesan cream sauce",
+  "blurb": "A quick, cosy dinner of golden spiced chicken in a parmesan cream sauce.",
+  "facts": [
+    { "label": "Serves", "value": "4" },
+    { "label": "Prep", "value": "5 mins" },
+    { "label": "Cook", "value": "35 mins" }
+  ],
+  "ingredients": [
+    {
+      "group": "For the chicken",
+      "items": [
+        "**8** boneless chicken thighs",
+        "**4 tbsp** olive oil",
+        "**2 tsp** tomato purée",
+        "**1 tsp** salt",
+        "**1 tsp** black pepper",
+        "**2 tsp** garlic powder",
+        "**1 tsp** dried mixed herbs",
+        "**3 tsp** paprika",
+        "**1 tsp** cayenne pepper *(optional)*"
+      ]
+    },
+    {
+      "group": "For the sauce",
+      "items": [
+        "**4 tbsp** butter",
+        "**1 tsp** salt",
+        "**1 tsp** black pepper",
+        "**1 tsp** garlic powder",
+        "**1 tsp** dried mixed herbs",
+        "**3 tsp** paprika",
+        "**1 tsp** cayenne pepper *(optional)*",
+        "**200ml** double cream",
+        "**4 tbsp** grated parmesan",
+        "**A handful** of chopped chives, to finish"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Method",
+      "steps": [
+        "In a bowl, mix the **8 boneless chicken thighs** with **4 tbsp olive oil**, **2 tsp tomato purée**, **1 tsp salt**, **1 tsp black pepper**, **2 tsp garlic powder**, **1 tsp dried mixed herbs**, **3 tsp paprika** and **1 tsp cayenne pepper**, if using.",
+        "Heat a large pan over medium-low heat and cook the thighs for **6–8 minutes** on each side, until golden and cooked through (at least **75°C** in the thickest part, or no pink when cut). Cook in two batches so the pan isn't crowded. Remove and set aside.",
+        "Spoon out any excess fat, then in the same pan melt the **4 tbsp butter**. Add **1 tsp salt**, **1 tsp black pepper**, **1 tsp garlic powder**, **1 tsp dried mixed herbs**, **3 tsp paprika** and **1 tsp cayenne pepper**, if using, and let them sizzle for **30 seconds**.",
+        "Pour in the **200ml double cream**, stir well and simmer for a minute.",
+        "Add the **4 tbsp grated parmesan** and stir until melted and creamy.",
+        "Place the chicken on a pile of mashed potatoes, pour the creamy sauce over the top and finish with **a handful of chopped chives**."
+      ]
+    }
+  ],
+  "credit": "Adapted from @cookingwithzainab"
+}

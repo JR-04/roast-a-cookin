@@ -1,0 +1,72 @@
+{
+  "id": "rose-tteokbokki",
+  "title": "Rosé Tteokbokki",
+  "category": "Weeknight Suppers",
+  "order": 7,
+  "tagline": "Rice cakes, bacon, sausage, gochujang cream sauce",
+  "blurb": "Chewy rice cakes with crispy bacon and mini sausages in a creamy, orange gochujang sauce, finished with melted mozzarella and a hard-boiled egg.",
+  "facts": [
+    { "label": "Serves", "value": "2" },
+    { "label": "Soak rice cakes", "value": "1 hour" }
+  ],
+  "ingredients": [
+    {
+      "group": "For the tteokbokki",
+      "items": [
+        "**1 pound** rice cake for tteokbokki, soaked in cold water for 1 hour",
+        "**4 strips** of bacon (100 grams), cut into bite sized pieces",
+        "**8** mini sausages, with a few slits cut into each",
+        "**¼** of a medium-sized onion (about ¼ cup worth), chopped into small pieces",
+        "**2** garlic cloves, minced",
+        "**1 cup** water",
+        "**1 cup** shredded mozzarella cheese",
+        "**1** spring onion, chopped",
+        "**2** hard boiled eggs, shelled"
+      ]
+    },
+    {
+      "group": "For the sauce",
+      "items": [
+        "**2 tbsp** gochujang",
+        "**1 tbsp** gochu-garu",
+        "**1 tsp** soy sauce",
+        "**2 tbsp** sugar",
+        "**1 cup** whole milk",
+        "**½ cup** double cream",
+        "**½ cup** water"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Directions",
+      "sublabel": "Make the sauce",
+      "steps": [
+        "Combine the **2 tbsp gochujang**, **1 tbsp gochu-garu**, **1 tsp soy sauce**, **2 tbsp sugar**, **1 cup whole milk**, **½ cup double cream** and **½ cup water** in a bowl. Mix well until it has **no lumps** and becomes **orange** in colour.",
+        "Set it aside."
+      ]
+    },
+    {
+      "heading": "Directions",
+      "sublabel": "Cook rosé tteokbokki",
+      "steps": [
+        "Drain the **1 pound rice cakes**.",
+        "Heat up a thick bottomed pan over **medium heat**. Add the **4 strips of bacon** and stir for about **5 minutes** until crispy and golden brown.",
+        "Turn off the pan and pour out the excess fat from the bacon into a small bowl. Discard the fat.",
+        "Turn the heat on to **medium-high**. Add the **2 minced garlic cloves** and **¼ chopped onion** to the bacon and stir for **1 minute**.",
+        "Add the **8 mini sausages**, stirring with a wooden spoon for a minute, until the sausage splits a little along the slits.",
+        "Add the rice cake and **1 cup water** and stir. Cover and cook for **5 minutes** until the rice cake gets tender.",
+        "Open and add the sauce, mixing well with the wooden spoon. Cook another **5 minutes**, stirring occasionally.",
+        "Add the **1 cup shredded mozzarella** and stir to melt."
+      ]
+    },
+    {
+      "heading": "Serve",
+      "steps": [
+        "Stir and ladle the tteokbokki and broth into bowls, with the **2 hard boiled eggs** (one per bowl).",
+        "Sprinkle the **1 chopped spring onion** over the top and serve right away."
+      ]
+    }
+  ],
+  "credit": "Adapted from maangchi.com"
+}
