@@ -1807,9 +1807,45 @@ html:not(.has-timers) .cook {
   width: 18px;
   height: 18px;
 }
-.no-photo .photo-btn {
-  right: calc(var(--pad) + 10px);
-  bottom: 10px;
+.photo-btn[hidden] {
+  display: none;
+}
+/* The + in "Photo to come": the whole dashed box is the button */
+.add-photo {
+  place-self: stretch;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 10px;
+  padding: 0;
+  border: 0;
+  border-radius: 2px;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.add-plus {
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--terra-strong);
+  color: var(--on-terra);
+  box-shadow: var(--shadow);
+  transition: transform 0.12s ease;
+}
+.add-plus .icon {
+  width: 30px;
+  height: 30px;
+  stroke-width: 2.4;
+}
+.add-photo:active .add-plus {
+  transform: scale(0.92);
+}
+.setup-return {
+  margin-bottom: 12px;
 }
 .sheet-wrap {
   position: fixed;

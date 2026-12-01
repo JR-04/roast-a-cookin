@@ -1,4 +1,5 @@
 // "Add photos from this phone": a one-time setup that gives this phone a key to the recipe book.
+import { getRecipe } from './data';
 import { BOOK, checkKey, GitHubError } from './github';
 import { esc } from './format';
 import { icons } from './icons';
@@ -6,15 +7,28 @@ import { getPhotoKey, setPhotoKey } from './prefs';
 
 const NEW_KEY_URL = 'https://github.com/settings/personal-access-tokens/new';
 
+// The recipe whose + led here, so the setup can lead back to it (forgotten if the app is reopened)
+let cameFrom: string | null = null;
+
+/** Opens the setup from a recipe's "Photo to come" +. */
+export function openSetupFrom(recipeId: string): void {
+  cameFrom = recipeId;
+  location.hash = 'photo-setup';
+}
+
 export function renderSetup(root: HTMLElement): () => void {
   document.title = "Add photos from this phone · Roast a-cookin'";
+  const from = cameFrom ? getRecipe(cameFrom) : undefined;
+  cameFrom = null;
+  const backHref = from ? `#${esc(from.id)}` : '#';
+  const backLabel = from ? `Back to ${esc(from.title)}` : 'Back to all recipes';
 
   const draw = () => {
     const connected = !!getPhotoKey();
     root.innerHTML = `
       <div class="home setup">
         <header class="shop-top">
-          <a class="back-small" href="#" aria-label="Back to all recipes">${icons.back}</a>
+          <a class="back-small" href="${backHref}" aria-label="${backLabel}">${icons.back}</a>
           <div>
             <p class="eyebrow">For the book's owner</p>
             <h1 class="app-title">Add photos from this phone</h1>
@@ -24,8 +38,10 @@ export function renderSetup(root: HTMLElement): () => void {
           connected
             ? `<div class="box">
                 <h3>This phone is set up</h3>
-                <p>Open any recipe and tap <b>Add photo</b> (or <b>Change photo</b>) on the picture at the top.</p>
+                <p>On any recipe, tap the <b>+</b> where it says <i>Photo to come</i>, or <b>Change photo</b> on a
+                  recipe that already has a picture.</p>
               </div>
+              ${from ? `<a class="btn primary setup-return" href="${backHref}">${icons.back}<span>${backLabel}</span></a>` : ''}
               <button type="button" class="btn danger" data-act="disconnect">Disconnect this phone</button>`
             : `<p class="blurb">Photos you add go straight into the recipe book, so everyone sees them. To allow that, this phone needs a key from your GitHub account. You only do this once on each phone.</p>
               <ol class="setup-steps">

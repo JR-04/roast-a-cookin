@@ -14,7 +14,7 @@ import {
   getCooked, getNote, getPhotoKey, getServings, getUnits, isFavourite, setNote, setRating, setServings, setUnits,
   toggleCookedToday, toggleFavourite, type Units,
 } from './prefs';
-import { choosePhoto } from './photo';
+import { choosePhoto, explainPhotoSetup } from './photo';
 import { addToShoppingList } from './shopping';
 import { shortDate, today } from './store';
 import { bindTicks, clearTicks, paintTicks } from './ticks';
@@ -105,8 +105,10 @@ export function renderRecipe(root: HTMLElement, id: string): () => void {
   if (!r) return notFound(root);
   document.title = `${r.title} · Roast a-cookin'`;
 
-  // Phones set up to add photos (see setup.ts) get an "Add photo" button. Not in the shareable prototype.
-  const canAddPhotos = import.meta.env.MODE !== 'prototype' && !!getPhotoKey();
+  // "Photo to come" gets a + button for adding one (a phone that isn't set up is told how), and phones set up
+  // to add photos (see setup.ts) also get "Change photo" on a recipe that has one. Not in the shareable prototype.
+  const photosAllowed = import.meta.env.MODE !== 'prototype';
+  const canAddPhotos = photosAllowed && !!getPhotoKey();
   const notesAt = (place: Note['place']) =>
     (r.notes ?? []).filter((n) => (n.place ?? 'after-method') === place).map(noteHtml).join('');
   const total = ingredientCount(r);
@@ -125,7 +127,7 @@ export function renderRecipe(root: HTMLElement, id: string): () => void {
           <div class="hero-pic"></div>
           <button type="button" class="back-btn" data-back aria-label="Back to all recipes">${icons.back}</button>
           ${favButton('fav-btn')}
-          ${canAddPhotos ? `<button type="button" class="photo-btn" data-photo>${icons.camera}<span>Add photo</span></button>` : ''}
+          ${canAddPhotos ? `<button type="button" class="photo-btn" data-photo hidden>${icons.camera}<span>Change photo</span></button>` : ''}
         </div>
         <header class="rhead">
           <p class="eyebrow">${esc(r.category)}</p>
@@ -187,9 +189,13 @@ export function renderRecipe(root: HTMLElement, id: string): () => void {
     heroEl.classList.toggle('no-photo', !url);
     heroEl.querySelector('.hero-pic')!.innerHTML = url
       ? `<img class="hero-img" src="${esc(url)}" alt="${esc(r!.photoAlt ?? r!.title)}" decoding="async">`
-      : `<div class="hero-ph placeholder"><span>Photo to come</span></div>`;
-    const label = heroEl.querySelector('.photo-btn span');
-    if (label) label.textContent = url ? 'Change photo' : 'Add photo';
+      : photosAllowed
+        ? `<div class="hero-ph placeholder"><button type="button" class="add-photo" data-photo>
+            <span class="add-plus">${icons.plus}</span><span class="add-label"><span class="sr-only">Add a photo. </span>Photo to come</span>
+          </button></div>`
+        : `<div class="hero-ph placeholder"><span>Photo to come</span></div>`;
+    const change = heroEl.querySelector<HTMLElement>('.photo-btn');
+    if (change) change.hidden = !url;
   }
   drawHero();
   let closeCook: (() => void) | null = null;
@@ -307,7 +313,8 @@ export function renderRecipe(root: HTMLElement, id: string): () => void {
       setUnits(u);
       drawAmounts(`[data-units="${u}"]`);
     } else if (t.closest('[data-photo]')) {
-      choosePhoto(r, drawHero);
+      if (getPhotoKey()) choosePhoto(r, drawHero);
+      else explainPhotoSetup(r);
     } else if (t.closest('[data-shop]')) {
       addToShoppingList(r, currentView(r));
     } else if (t.closest('[data-fav]')) {

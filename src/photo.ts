@@ -4,6 +4,7 @@ import { addPhotoToBook, GitHubError } from './github';
 import { esc } from './format';
 import { icons } from './icons';
 import { getPhotoKey, setPendingPhoto } from './prefs';
+import { openSetupFrom } from './setup';
 import { showToast } from './toast';
 import type { Recipe } from './types';
 
@@ -46,6 +47,48 @@ export function choosePhoto(r: Recipe, onAdded: () => void): void {
     if (file) void offerPhoto(r, file, onAdded);
   });
   input.click();
+}
+
+/** Tapping + on a phone that isn't set up: explains why, and offers the one-time setup. */
+export function explainPhotoSetup(r: Recipe): void {
+  const opener = document.activeElement as HTMLElement | null;
+  const el = document.createElement('div');
+  el.className = 'sheet-wrap';
+  el.innerHTML = `
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="photo-h">
+      <h2 id="photo-h" class="sheet-title">Add a photo to ${esc(r.title)}</h2>
+      <p class="sheet-note">Photos go straight into the recipe book for everyone, so they can only be added from a phone
+        that's been set up by the book's owner. It's a one-time setup and takes about two minutes.</p>
+      <div class="sheet-actions">
+        <button type="button" class="btn" data-act="cancel">Not now</button>
+        <button type="button" class="btn primary" data-act="setup">Set up this phone</button>
+      </div>
+    </div>`;
+  document.body.appendChild(el);
+  document.documentElement.classList.add('lock');
+  el.querySelector<HTMLElement>('[data-act="setup"]')!.focus();
+
+  const close = () => {
+    window.removeEventListener('hashchange', close);
+    el.remove();
+    document.documentElement.classList.remove('lock');
+  };
+  window.addEventListener('hashchange', close);
+  el.addEventListener('click', (e) => {
+    const act = (e.target as HTMLElement).closest<HTMLElement>('[data-act]')?.dataset.act;
+    if (act === 'setup') {
+      openSetupFrom(r.id); // closes this as the page changes
+    } else if (act === 'cancel' || e.target === el) {
+      close();
+      opener?.focus?.();
+    }
+  });
+  el.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      close();
+      opener?.focus?.();
+    }
+  });
 }
 
 /** Shrinks a chosen photo and asks "Add this photo?" */

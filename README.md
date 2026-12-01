@@ -72,7 +72,8 @@ note), `ticks` (`{ "label": "Tick off:", "count": 4, "text": "…" }` tick boxes
 
 ## Photos
 
-- **From your phone:** open a recipe and tap *Add photo*. The first time, set up the phone via *Add photos from your
+- **From your phone:** open a recipe and tap the **+** where it says *Photo to come* (or *Change photo* on one that
+  already has a picture). The first time, the phone needs setting up: tapping + offers it, or use *Add photos from your
   phone* at the bottom of the home screen (it needs a key from GitHub; the screen walks you through it). The photo is
   shrunk on the phone and saved as `images/<id>.jpg`, and everyone sees it a couple of minutes later.
 - **Any other way:** put the picture in `images/` (around 1600 pixels on the longest side keeps it quick to load) and set
