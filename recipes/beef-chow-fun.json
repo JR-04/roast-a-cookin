@@ -1,0 +1,78 @@
+{
+  "id": "beef-chow-fun",
+  "title": "Beef Chow Fun",
+  "category": "Weeknight Suppers",
+  "order": 9,
+  "tagline": "Wide rice noodles, seared flank steak, dark soy",
+  "blurb": "Fresh wide rice noodles stir-fried in a smoking-hot wok with tender flank steak, bean sprouts and spring onions, glossy with dark soy.",
+  "facts": [
+    { "label": "Serves", "value": "2" },
+    { "label": "Prep", "value": "20 mins" },
+    { "label": "Cook", "value": "10 mins" }
+  ],
+  "ingredients": [
+    {
+      "group": "Beef and prep",
+      "items": [
+        "**250g** beef flank",
+        "**1 pinch** bicarbonate of soda",
+        "**1 tsp** cornflour",
+        "**1 tbsp** light soy sauce",
+        "**1 tbsp** Shaoxing wine",
+        "**1** onion",
+        "**3** spring onions",
+        "**500g** fresh Cantonese wide rice noodles (hor fun / he fen)"
+      ]
+    },
+    {
+      "group": "Stir fry",
+      "items": [
+        "**100ml** vegetable oil",
+        "**2 tbsp** dark soy sauce",
+        "**1 tbsp** light soy sauce",
+        "**1 tbsp** oyster sauce",
+        "**1 tsp** sugar",
+        "A pinch of MSG",
+        "**2 cups** bean sprouts",
+        "Salt, to taste"
+      ]
+    }
+  ],
+  "kit": ["Wok", "Large slotted spoon", "2 wooden spatulas"],
+  "sections": [
+    {
+      "heading": "Prep",
+      "steps": [
+        "Slice the **250g beef flank** into thin strips, about 2mm thick, against the grain.",
+        "Place the sliced beef into a medium bowl before adding the **1 pinch of bicarbonate of soda**, **1 tsp cornflour**, **1 tbsp light soy sauce** and **1 tbsp Shaoxing wine**. Mix through to marinate at room temperature for **15 minutes**, or transfer to the fridge for **1 hour**.",
+        "Peel, then slice the **1 onion** in half, then cut it into thick pieces, with the direction of the grain.",
+        "Slice the **3 spring onions** on a bias and set aside.",
+        "If the **500g rice noodles** are clumped together, blanch them in boiling water for **10 seconds**, plunge into ice water to cool and drain well so the strands separate easily.",
+        "Make sure all the remaining ingredients are measured and ready to use before you start cooking."
+      ]
+    },
+    {
+      "heading": "Stir fry",
+      "steps": [
+        "Set the wok over high heat with **3 tbsp vegetable oil**. Once the oil's hot and just starts to smoke, add the **250g marinated beef**. Spread the slices over the surface of the wok and sear for **30 seconds** on each side. Once the beef has seared but is still raw in the centre, use a slotted spoon to lift it out of the wok and set aside to rest.",
+        "Allow the temperature of the wok to come back up before adding the **1 sliced onion**. Stir-fry for **30–40 seconds** before adding another **2 tbsp** of oil, followed by the **500g noodles**.",
+        "Stir the noodles through the onion and oil, frying until they're warmed through and have darkened in colour.",
+        "Tip the **2 tbsp dark soy sauce**, **1 tbsp light soy sauce** and **1 tbsp oyster sauce** around the rim of the wok. Toss through the noodles with the **1 tsp sugar** and a pinch of MSG.",
+        "Finally, add the **2 cups bean sprouts**, **3 sliced spring onions** and the seared beef. Toss together until the noodles are a glistening dark amber colour, without any sauce pooling at the bottom of the wok. Taste and adjust the seasoning with a pinch of salt if needed. Serve on a large plate and enjoy fresh."
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "title": "Good to know",
+      "sublabel": "Tips",
+      "items": [
+        "**Go easy on the bicarb.** It makes the flank steak really tender, but too much and you'll taste it. A small pinch is plenty.",
+        "**Pour the sauces down the hot sides of the wok**, not onto the noodles. They caramelise on the way down and the noodles don't go soggy.",
+        "**Toss with two flat spatulas, not tongs.** Once cooked, the noodles are soft and tear easily.",
+        "**Best eaten straight away.** Leftovers keep for a day in the fridge. Reheat them in a hot wok with a splash of water."
+      ]
+    }
+  ],
+  "credit": "Adapted from andy-cooks.com"
+}
