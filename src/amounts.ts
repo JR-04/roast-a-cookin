@@ -75,7 +75,7 @@ const PLURALS: Record<string, string> = {
   // nouns that often follow a bare number
   egg: 'eggs', onion: 'onions', lime: 'limes', lemon: 'lemons', leek: 'leeks', potato: 'potatoes',
   tomato: 'tomatoes', breast: 'breasts', thigh: 'thighs', sausage: 'sausages', pepper: 'peppers',
-  baguette: 'baguettes', cabbage: 'cabbages',
+  baguette: 'baguettes', cabbage: 'cabbages', shallot: 'shallots', piece: 'pieces',
 };
 const SINGULARS = Object.fromEntries(Object.entries(PLURALS).map(([s, p]) => [p, s]));
 
@@ -85,6 +85,13 @@ function agree(word: string, value: number): string {
   const swap = value > 1 ? PLURALS[lower] : SINGULARS[lower];
   if (!swap) return word;
   return word[0] === word[0].toUpperCase() ? swap[0].toUpperCase() + swap.slice(1) : swap;
+}
+
+/** Makes the counted noun agree: the word before "of" ("2 pieces of ginger"), otherwise the last word. */
+function agreeNoun(text: string, count: number): string {
+  const ofAt = text.search(/\s+of\s/i);
+  if (ofAt > 0) return text.slice(0, ofAt).replace(/[A-Za-z]+$/, (w) => agree(w, count)) + text.slice(ofAt);
+  return text.replace(/([A-Za-z]+)(\W*)$/, (_, w, tail) => agree(w, count) + tail);
 }
 
 interface Converted {
@@ -189,7 +196,7 @@ function rewriteLead(seg: string, v: View): { text: string; count?: number } {
   let rest = amountsIn(seg.slice(m.length), v, true);
   const count = values[values.length - 1];
   // "1 diced onion" → "2 diced onions": the noun is usually the last word
-  rest = rest.replace(/([A-Za-z]+)(\W*)$/, (_, w, tail) => agree(w, count) + tail);
+  rest = agreeNoun(rest, count);
   return { text: `${lead}${approx}${nums.join(sep ?? '')}${rest}`, count: seg.slice(m.length).trim() ? undefined : count };
 }
 
@@ -219,10 +226,10 @@ function adjust(text: string, v: View, kind: 'ingredient' | 'step'): string {
     let t = kind === 'ingredient' ? amountsIn(part, v, true) : amountsIn(part, { ...v, factor: 1 }, false);
     t = temperatures(t, v.units);
     // "**1** spring onion, chopped" → "**2** spring onions, chopped": the noun is the last word
-    // before the first comma or bracket. Skip "**¼** of a medium onion".
+    // before the first comma or bracket (or the word before "of"). Skip "**¼** of a medium onion".
     if (pendingCount !== undefined && !/^\s*of\b/i.test(t)) {
-      const count = pendingCount;
-      t = t.replace(/^([^,(;]*?)([A-Za-z]+)(\s*)(?=[,(;]|$)/, (_, pre, w, sp) => pre + agree(w, count) + sp);
+      const head = t.match(/^[^,(;]*/)![0];
+      t = agreeNoun(head, pendingCount) + t.slice(head.length);
     }
     pendingCount = undefined;
     return t;

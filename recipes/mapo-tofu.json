@@ -1,0 +1,71 @@
+{
+  "id": "mapo-tofu",
+  "title": "Mapo Tofu",
+  "category": "Weeknight Suppers",
+  "order": 10,
+  "tagline": "Silken tofu, pork mince, Sichuan pepper",
+  "blurb": "A Sichuan classic: soft cubes of silken tofu and pork mince in a fiery, tingly sauce of doubanjiang, chilli crisp and freshly toasted Sichuan peppercorns.",
+  "facts": [
+    { "label": "Serves", "value": "4" },
+    { "label": "Prep", "value": "15 mins" },
+    { "label": "Cook", "value": "15 mins" }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "**2** shallots",
+        "**4** garlic cloves",
+        "**1** thumb-size piece of ginger",
+        "**2** spring onions",
+        "**500g** silken tofu",
+        "**1 tbsp** Sichuan peppercorns",
+        "**4 tbsp** grapeseed or neutral flavoured oil",
+        "**250g** pork mince",
+        "**2 tbsp** doubanjiang",
+        "**1 tbsp** soy sauce",
+        "**1 tsp** dark soy sauce",
+        "**1 tsp** black vinegar",
+        "**1 tsp** sugar",
+        "**2 tbsp** chilli crisp (chilli oil with crispy bits)",
+        "**250ml** chicken stock",
+        "**2 tsp** cornflour",
+        "Salt"
+      ]
+    }
+  ],
+  "kit": ["Wok", "Medium saucepan", "Slotted spoon", "Mortar and pestle"],
+  "sections": [
+    {
+      "heading": "Method",
+      "steps": [
+        "Peel and finely dice the **2 shallots** and **4 garlic cloves**, then set aside.",
+        "Peel and finely grate the **1 thumb-size piece of ginger** before adding it to the diced shallots and garlic.",
+        "Finely slice the **2 spring onions** on a bias and set aside in a separate container.",
+        "Half fill a medium saucepan with water and place over high heat. Season the water with **½ tsp salt**.",
+        "Dice the **500g silken tofu** into 1cm cubes. Boil for **3 minutes**, then lift out with a slotted spoon into a medium bowl and set aside.",
+        "Dry toast the **1 tbsp Sichuan peppercorns** in the wok over a low heat for **30 seconds**, or until fragrant. Once toasted, transfer them to a mortar and pestle and lightly crush.",
+        "Set the wok over a high heat and add the **4 tbsp oil**. Once hot, add the **250g pork mince** and sear. Use a spatula to break up the mince, then add the **2 tbsp doubanjiang**. Continue searing until the mince turns a glossy red colour.",
+        "Add the **2 diced shallots**, the grated ginger and the **4 diced garlic cloves**. Stir for **1 minute**, or until fragrant.",
+        "Add the **1 tbsp soy sauce**, **1 tsp dark soy sauce**, **1 tsp black vinegar**, **1 tsp sugar**, **2 tbsp chilli crisp** and the crushed Sichuan peppercorns. Stir through until well combined before adding the **250ml chicken stock**.",
+        "Mix the **2 tsp cornflour** with **2 tbsp** of cold water, then stir it through the wok.",
+        "Add the **500g blanched tofu** and bring to a simmer for **3 minutes**.",
+        "Taste and adjust the seasoning with more soy or sugar if needed.",
+        "Pour the mapo tofu into a large serving bowl and garnish with the **2 sliced spring onions**."
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "title": "Good to know",
+      "sublabel": "Tips",
+      "items": [
+        "**Watch the peppercorns.** They burn quickly, so keep them moving and tip them out as soon as they smell fragrant.",
+        "**Fold, don't stir.** Silken tofu breaks up easily, so nudge it around with the back of the spatula once it's in the wok.",
+        "**Thicken in two goes.** Cornflour sinks, so stir the mix just before pouring. Adding it in two goes lets you control how thick the sauce gets.",
+        "**Doubanjiang** is a salty, spicy paste of fermented broad beans and chilli, from Asian grocers. If silken tofu is too fragile to handle, soft tofu works too.",
+        "**Leftovers** keep for 3 days in the fridge. Don't freeze it: the tofu goes spongy."
+      ]
+    }
+  ],
+  "credit": "Adapted from andy-cooks.com"
+}
