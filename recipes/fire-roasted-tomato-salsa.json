@@ -35,5 +35,33 @@
       ]
     }
   ],
+  "card": {
+    "steps": {
+      "do": "blend to your liking; taste, add salt if needed",
+      "from": [
+        {
+          "do": "grill on high ≈ 15 min, flipping halfway; cool and peel",
+          "from": [
+            "**1,150 g** heirloom tomatoes"
+          ]
+        },
+        {
+          "do": "roast on a hot comal until blackened, ≈ 10 min; cool, peel the garlic, stem the chillies",
+          "from": [
+            "**70 g** banana peppers",
+            "**23 g** chiltepin chillies",
+            "**10 g** jalapeño peppers",
+            "**50 g** garlic, in its paper",
+            "**50 g** white onion, quartered"
+          ]
+        },
+        "**5 g** kosher salt",
+        "**3 g** chicken bouillon *(optional)*"
+      ]
+    },
+    "after": [
+      "Serve warm or at room temperature"
+    ]
+  },
   "credit": "Adapted from jonathanzaragoza.com, scaled down by a third"
 }

@@ -52,11 +52,42 @@ favourites, ticks and notes are saved against it. `shopping-list` and `photo-set
 | `timeline` | no | Label/text pairs shown in a dark box (e.g. Day 1 / Overnight / Day 2). |
 | `kit` | no | A "You'll need" list. |
 | `notes` | no | Boxes with `title` plus `text` (or a list of `items`). Add `"place": "after-ingredients"` to show one under the ingredients; otherwise it goes after the method. |
+| `card` | no | The layout of the recipe card (see below). Without one, the recipe has no *Recipe card* button. |
 | `credit` | no | Where the recipe came from. Keep it. |
 
 A step can be plain text, or an object with `text` plus any of: `list` (a short bulleted list), `aside` (a muted
 note), `ticks` (`{ "label": "Tick off:", "count": 4, "text": "…" }` tick boxes) or `stages`
 (`[{ "value": "8 mins", "text": "at 240°C", "dark": false }]` boxes).
+
+### The recipe card
+
+The *Recipe card* button shows the whole recipe as one table: the ingredients down the left, and each step to the right
+of the things it combines, with the last step at the far right. It follows the servings and units chosen on the recipe
+page, and *Save / share picture* turns it into an image (always in the light colours).
+
+The layout is written by hand in `card`. `steps` is the **last** step; its `from` lists what goes into it, which can be
+ingredients (text) or earlier steps (more `{ "do", "from" }`). `before` and `after` are optional full-width rows.
+
+```json
+"card": {
+  "before": ["Preheat the oven to 180°C"],
+  "steps": { "do": "fold; bake 55 min", "from": [
+    { "do": "mash until smooth", "from": [
+      { "do": "mash", "from": ["**2** ripe bananas"] },
+      { "do": "melt", "from": ["**90g** butter"] },
+      "**1 tsp** vanilla extract"
+    ] },
+    { "do": "whisk", "from": ["**170g** plain flour", "**130g** sugar"] }
+  ] },
+  "after": ["Cool 10 min in the tin, then on a rack"]
+}
+```
+
+- Ingredients on the card start with the same bold amount as in the ingredients list (the check makes sure they
+  match). Every ingredient should appear once.
+- Keep step text short and lower-case, like "whisk" or "simmer 10 min". Bold amounts in steps scale; times don't.
+- Join steps that follow each other ("brown the beef, then add the onion") to keep the card narrow: about 6 columns at
+  most. The check warns above 8.
 
 ### Writing rules
 
@@ -97,7 +128,7 @@ npm run prototype  # the whole app as one file in dist-prototype/, for sharing a
 The app is plain TypeScript built with Vite, with no server. The code is in `src/`:
 
 - `main.ts` switches pages.
-- `home.ts`, `recipe.ts`, `cook.ts`, `shopping.ts` and `setup.ts` are the screens.
+- `home.ts`, `recipe.ts`, `cook.ts`, `shopping.ts` and `setup.ts` are the screens. `card.ts` is the recipe card.
 - `amounts.ts` handles servings and units.
 - `timers.ts`, `ticks.ts` and `prefs.ts` handle what's saved on the phone.
 - `github.ts` and `photo.ts` handle adding photos.

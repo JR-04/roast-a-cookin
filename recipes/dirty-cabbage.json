@@ -59,5 +59,48 @@
       ]
     }
   ],
+  "card": {
+    "steps": {
+      "do": "taste and adjust; heat off, stir in; serve with extra toppings",
+      "from": [
+        {
+          "do": "toss; cook 2–3 min",
+          "from": [
+            {
+              "do": "toss; cover, cook 4–5 min",
+              "from": [
+                {
+                  "do": "medium heat; stir 1 min",
+                  "from": [
+                    {
+                      "do": "press flat; brown 5 min, flip, break up, 2–3 min more",
+                      "from": [
+                        "**1 tbsp** neutral oil",
+                        "**500g** pork mince"
+                      ]
+                    },
+                    "**½ bunch** spring onions: the whites",
+                    "**4** garlic cloves, grated",
+                    "**1 tbsp** fresh ginger, grated"
+                  ]
+                },
+                "**1 small** green cabbage, thinly sliced",
+                "**2 tbsp** soy sauce",
+                "**1 tbsp** oyster sauce *(optional)*",
+                "**1 tbsp** rice vinegar",
+                "**2 tsp** toasted sesame oil",
+                "**½ tsp** ground white pepper",
+                "**2 tbsp** chili crisp"
+              ]
+            },
+            "**1½ to 2 cups** day-old cooked rice",
+            "**1 tbsp** sriracha *(optional)*"
+          ]
+        },
+        "The spring onion tops",
+        "**1 to 2 tsp** sesame seeds"
+      ]
+    }
+  },
   "credit": "Adapted from heresyourbite.substack.com"
 }

@@ -41,6 +41,28 @@ export interface Section {
   note?: { title: string; text: string | string[] };
 }
 
+/**
+ * One box on the recipe card: an ingredient (plain text, starting with its bold amount),
+ * or a step that combines the boxes listed in `from`.
+ */
+export type CardItem = string | CardStep;
+
+export interface CardStep {
+  /** What happens, e.g. "mash until smooth" or "bake **180°C** 55 min". */
+  do: string;
+  from: CardItem[];
+}
+
+/** The recipe card: ingredients down the left, steps joining them towards the right. */
+export interface Card {
+  /** Full-width rows at the top, e.g. "Preheat the oven to **180°C fan**". */
+  before?: string[];
+  /** The last step, which (through its `from`) holds everything else. */
+  steps: CardStep;
+  /** Full-width rows at the bottom, e.g. "Serve on mashed potatoes". */
+  after?: string[];
+}
+
 export interface Recipe {
   id: string;
   title: string;
@@ -56,5 +78,6 @@ export interface Recipe {
   kit?: string[];
   notes?: Note[];
   sections: Section[];
+  card?: Card;
   credit?: string;
 }

@@ -41,5 +41,41 @@
       ]
     }
   ],
+  "card": {
+    "steps": {
+      "do": "stir in; top with Parmesan if you like",
+      "from": [
+        {
+          "do": "add; cook 50 min more",
+          "from": [
+            {
+              "do": "slow cook: high 2–3 hrs, or low for double",
+              "from": [
+                {
+                  "do": "fry 1 min",
+                  "from": [
+                    "**100g** cooked chorizo"
+                  ]
+                },
+                "**3** chicken breasts",
+                "**2 tbsp** red pesto",
+                "**A handful** of sundried tomatoes",
+                "**4** garlic cloves",
+                "**1 tbsp** basil or mixed herbs",
+                "**100ml** chicken stock",
+                "Salt and pepper"
+              ]
+            },
+            "**230g** dry orzo",
+            "**700ml** chicken stock",
+            "Sweet peppers"
+          ]
+        },
+        "**A handful** of spinach or basil",
+        "**200ml** double cream",
+        "Parmesan *(optional)*"
+      ]
+    }
+  },
   "credit": "Adapted from Bored of Lunch"
 }

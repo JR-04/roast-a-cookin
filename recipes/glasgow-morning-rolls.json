@@ -88,5 +88,46 @@
       ]
     }
   ],
+  "card": {
+    "steps": {
+      "do": "cover; rise until doubled. Bake 240°C: 8 min, 10 min top heat only, then grill to char. Cool on a rack",
+      "from": [
+        {
+          "do": "Day 2: divide into **9**, shape into balls, roll in rice flour; into an oiled, floured tray",
+          "from": [
+            {
+              "do": "stretch & fold 4 rounds, 15 min rests; coil fold. Rise until doubled in an oiled tub, then fridge overnight",
+              "from": [
+                {
+                  "do": "mix; cover, rest 15 min",
+                  "from": [
+                    {
+                      "do": "stir; set aside",
+                      "from": [
+                        "**7g** instant yeast",
+                        "**400ml** water",
+                        "A teaspoon of the sugar"
+                      ]
+                    },
+                    {
+                      "do": "rub in until like breadcrumbs",
+                      "from": [
+                        "**600g** strong white bread flour",
+                        "**12g** salt",
+                        "**12g** sugar (the rest)",
+                        "**35g** lard"
+                      ]
+                    }
+                  ]
+                },
+                "**A little** oil, for the tub and tray"
+              ]
+            },
+            "**Plenty** coarse rice flour"
+          ]
+        }
+      ]
+    }
+  },
   "credit": "Adapted from a recipe by Ali Stoner."
 }

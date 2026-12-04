@@ -9,6 +9,7 @@ import { esc, inline, paragraphs } from './format';
 import { icons } from './icons';
 import { setupDrawer } from './drawer';
 import { openCookMode } from './cook';
+import { openCard } from './card';
 import { flattenSteps, ingredientsHtml, kitHtml, stepBodyHtml } from './parts';
 import {
   getCooked, getNote, getPhotoKey, getServings, getUnits, isFavourite, setNote, setRating, setServings, setUnits,
@@ -141,6 +142,7 @@ export function renderRecipe(root: HTMLElement, id: string): () => void {
           }
           <div class="adjust-row"></div>
           <button type="button" class="cook-start" data-cook>${icons.play}<span>Start cook mode</span></button>
+          ${r.card ? `<button type="button" class="card-open" data-card>${icons.card}<span>Recipe card</span></button>` : ''}
         </header>
         <div class="rbody">
           <div class="rside">
@@ -199,6 +201,7 @@ export function renderRecipe(root: HTMLElement, id: string): () => void {
   }
   drawHero();
   let closeCook: (() => void) | null = null;
+  let closeCard: (() => void) | null = null;
 
   const removeDrawer = setupDrawer({
     host: root,
@@ -327,6 +330,8 @@ export function renderRecipe(root: HTMLElement, id: string): () => void {
       const n = Number(t.closest<HTMLElement>('[data-star]')!.dataset.star);
       setRating(r.id, getCooked(r.id).rating === n ? 0 : n);
       paintMine();
+    } else if (t.closest('[data-card]')) {
+      closeCard = openCard(r);
     } else if (t.closest('[data-cook]')) {
       closeCook = openCookMode(r, {
         onClose: (stepNo) => {
@@ -370,6 +375,7 @@ export function renderRecipe(root: HTMLElement, id: string): () => void {
   return () => {
     saveNoteNow();
     closeCook?.();
+    closeCard?.();
     heroObserver.disconnect();
     removeDrawer();
     window.removeEventListener('ticks', onTicks);

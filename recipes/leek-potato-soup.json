@@ -50,5 +50,59 @@
       ]
     }
   ],
+  "card": {
+    "steps": {
+      "do": "serve topped with the croutons, radicchio, olive oil, sumac and parsley",
+      "from": [
+        {
+          "do": "blend, strain; season",
+          "from": [
+            {
+              "do": "stock to just cover; lid on, simmer 30 min",
+              "from": [
+                {
+                  "do": "garlic 3–4 min, potatoes 5 min; wine in, reduce nearly completely",
+                  "from": [
+                    {
+                      "do": "low heat; soften 15–20 min, no colour",
+                      "from": [
+                        {
+                          "do": "render 10–15 min until crisp; lift out, keep the fat",
+                          "from": [
+                            "**70g** pancetta, in lardons"
+                          ]
+                        },
+                        "**2** leeks, thinly sliced",
+                        "**2** white onions, thinly sliced",
+                        "Olive oil (lots)"
+                      ]
+                    },
+                    "**5–6** cloves of garlic, sliced",
+                    "**3–4** medium potatoes, sliced",
+                    "**150–200ml** white wine"
+                  ]
+                },
+                "Chicken stock"
+              ]
+            },
+            "White pepper, MSG, salt, sumac, nutmeg"
+          ]
+        },
+        {
+          "do": "dice 2 cm, oil and salt; bake 160°C 15–20 min",
+          "from": [
+            "**1–2** slices of bread"
+          ]
+        },
+        {
+          "do": "sauté fast and hot in olive oil; salt and lemon",
+          "from": [
+            "Radicchio or parsley (chopped)",
+            "Lemon juice"
+          ]
+        }
+      ]
+    }
+  },
   "credit": "Adapted from @tahini_dirtbag"
 }

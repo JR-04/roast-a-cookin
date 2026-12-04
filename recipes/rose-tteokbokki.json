@@ -68,5 +68,53 @@
       ]
     }
   ],
+  "card": {
+    "steps": {
+      "do": "ladle into bowls, an egg in each; top with spring onion",
+      "from": [
+        {
+          "do": "stir in; cook 5 min, then melt in the cheese",
+          "from": [
+            {
+              "do": "add; cover, cook 5 min",
+              "from": [
+                {
+                  "do": "bacon 5 min until crisp; pour off the fat. Garlic and onion 1 min, then sausages 1 min",
+                  "from": [
+                    "**4 strips** of bacon, bite-sized",
+                    "**2** garlic cloves, minced",
+                    "**¼** of a medium onion, chopped",
+                    "**8** mini sausages, slit"
+                  ]
+                },
+                {
+                  "do": "drain",
+                  "from": [
+                    "**1 pound** rice cakes, soaked 1 hour"
+                  ]
+                },
+                "**1 cup** water"
+              ]
+            },
+            {
+              "do": "mix until smooth and orange",
+              "from": [
+                "**2 tbsp** gochujang",
+                "**1 tbsp** gochu-garu",
+                "**1 tsp** soy sauce",
+                "**2 tbsp** sugar",
+                "**1 cup** whole milk",
+                "**½ cup** double cream",
+                "**½ cup** water"
+              ]
+            },
+            "**1 cup** shredded mozzarella"
+          ]
+        },
+        "**2** hard boiled eggs, shelled",
+        "**1** spring onion, chopped"
+      ]
+    }
+  },
   "credit": "Adapted from maangchi.com"
 }

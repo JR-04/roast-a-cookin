@@ -74,5 +74,71 @@
       ]
     }
   ],
+  "card": {
+    "steps": {
+      "do": "add with the beef; toss until glistening dark amber; season",
+      "from": [
+        {
+          "do": "toss through",
+          "from": [
+            {
+              "do": "stir-fry 30–40 sec, add **2 tbsp** more oil and the noodles; fry until darkened",
+              "from": [
+                {
+                  "do": "halve; cut thick, with the grain",
+                  "from": [
+                    "**1** onion"
+                  ]
+                },
+                {
+                  "do": "if clumped: blanch 10 sec, ice water, drain",
+                  "from": [
+                    "**500g** fresh wide rice noodles"
+                  ]
+                }
+              ]
+            },
+            "**2 tbsp** dark soy sauce",
+            "**1 tbsp** light soy sauce",
+            "**1 tbsp** oyster sauce",
+            "**1 tsp** sugar",
+            "A pinch of MSG"
+          ]
+        },
+        {
+          "do": "very hot wok, **3 tbsp** of the oil; sear 30 sec a side; lift out",
+          "from": [
+            {
+              "do": "mix; marinate 15 min",
+              "from": [
+                {
+                  "do": "slice 2mm thin, against the grain",
+                  "from": [
+                    "**250g** beef flank"
+                  ]
+                },
+                "**1 pinch** bicarbonate of soda",
+                "**1 tsp** cornflour",
+                "**1 tbsp** light soy sauce",
+                "**1 tbsp** Shaoxing wine"
+              ]
+            },
+            "**100ml** vegetable oil"
+          ]
+        },
+        "**2 cups** bean sprouts",
+        {
+          "do": "slice on a bias",
+          "from": [
+            "**3** spring onions"
+          ]
+        },
+        "Salt, to taste"
+      ]
+    },
+    "after": [
+      "Serve on a large plate and eat straight away"
+    ]
+  },
   "credit": "Adapted from andy-cooks.com"
 }

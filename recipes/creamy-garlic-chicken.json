@@ -54,5 +54,64 @@
       ]
     }
   ],
+  "card": {
+    "steps": {
+      "do": "pour the sauce over the chicken; top with chives",
+      "from": [
+        {
+          "do": "cook 6–8 min a side, in 2 batches, to 75°C; set aside",
+          "from": [
+            {
+              "do": "mix in a bowl",
+              "from": [
+                "**8** boneless chicken thighs",
+                "**4 tbsp** olive oil",
+                "**2 tsp** tomato purée",
+                "**1 tsp** salt",
+                "**1 tsp** black pepper",
+                "**2 tsp** garlic powder",
+                "**1 tsp** dried mixed herbs",
+                "**3 tsp** paprika",
+                "**1 tsp** cayenne pepper *(optional)*"
+              ]
+            }
+          ]
+        },
+        {
+          "do": "stir until melted",
+          "from": [
+            {
+              "do": "stir; simmer 1 min",
+              "from": [
+                {
+                  "do": "sizzle 30 sec",
+                  "from": [
+                    {
+                      "do": "melt in the same pan",
+                      "from": [
+                        "**4 tbsp** butter"
+                      ]
+                    },
+                    "**1 tsp** salt",
+                    "**1 tsp** black pepper",
+                    "**1 tsp** garlic powder",
+                    "**1 tsp** dried mixed herbs",
+                    "**3 tsp** paprika",
+                    "**1 tsp** cayenne pepper *(optional)*"
+                  ]
+                },
+                "**200ml** double cream"
+              ]
+            },
+            "**4 tbsp** grated parmesan"
+          ]
+        },
+        "**A handful** of chopped chives"
+      ]
+    },
+    "after": [
+      "Serve on a pile of mashed potatoes"
+    ]
+  },
   "credit": "Adapted from @cookingwithzainab"
 }

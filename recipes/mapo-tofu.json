@@ -67,5 +67,74 @@
       ]
     }
   ],
+  "card": {
+    "steps": {
+      "do": "garnish; serve",
+      "from": [
+        {
+          "do": "add; simmer 3 min; taste and adjust",
+          "from": [
+            {
+              "do": "stir through, add the stock, then the slurry",
+              "from": [
+                {
+                  "do": "stir 1 min",
+                  "from": [
+                    {
+                      "do": "hot wok; sear, breaking up; add doubanjiang until glossy red",
+                      "from": [
+                        "**4 tbsp** neutral oil",
+                        "**250g** pork mince",
+                        "**2 tbsp** doubanjiang"
+                      ]
+                    },
+                    {
+                      "do": "dice / grate",
+                      "from": [
+                        "**2** shallots",
+                        "**4** garlic cloves",
+                        "**1** thumb-size piece of ginger"
+                      ]
+                    }
+                  ]
+                },
+                "**1 tbsp** soy sauce",
+                "**1 tsp** dark soy sauce",
+                "**1 tsp** black vinegar",
+                "**1 tsp** sugar",
+                "**2 tbsp** chilli crisp",
+                {
+                  "do": "dry toast 30 sec; crush",
+                  "from": [
+                    "**1 tbsp** Sichuan peppercorns"
+                  ]
+                },
+                "**250ml** chicken stock",
+                {
+                  "do": "mix with **2 tbsp** cold water",
+                  "from": [
+                    "**2 tsp** cornflour"
+                  ]
+                }
+              ]
+            },
+            {
+              "do": "cube 1 cm; boil 3 min in salted water",
+              "from": [
+                "**500g** silken tofu",
+                "Salt"
+              ]
+            }
+          ]
+        },
+        {
+          "do": "slice on a bias",
+          "from": [
+            "**2** spring onions"
+          ]
+        }
+      ]
+    }
+  },
   "credit": "Adapted from andy-cooks.com"
 }

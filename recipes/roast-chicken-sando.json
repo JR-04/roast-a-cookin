@@ -48,5 +48,45 @@
       ]
     }
   ],
+  "card": {
+    "steps": {
+      "do": "pile in the chicken salad, then the lettuce; close and cut in half",
+      "from": [
+        {
+          "do": "fold in; season",
+          "from": [
+            {
+              "do": "mix in a bowl",
+              "from": [
+                "**1 tsp** mustard",
+                "**2 tbsp** mayo",
+                "**2 tbsp** crème fraîche",
+                "**2 tbsp** red onion, finely diced",
+                "**1 tbsp** chives, chopped",
+                "**1 tsp** lemon juice"
+              ]
+            },
+            "**300g** roast chicken, shredded",
+            "**¼ tsp** salt and ¼ tsp pepper"
+          ]
+        },
+        {
+          "do": "shred finely",
+          "from": [
+            "**1 cup** butterhead lettuce"
+          ]
+        },
+        {
+          "do": "cut to length; slice open; mayo one side, pesto the other",
+          "from": [
+            "**1** sourdough baguette",
+            "**1 tbsp** mayo",
+            "**1 tbsp** pesto"
+          ]
+        },
+        "Crispy chicken skin *(optional)*"
+      ]
+    }
+  },
   "credit": "Adapted from @tahini_dirtbag"
 }

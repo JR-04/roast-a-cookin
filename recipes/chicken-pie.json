@@ -84,5 +84,59 @@
       ]
     }
   ],
+  "card": {
+    "before": [
+      "Preheat the oven to 180°C fan"
+    ],
+    "steps": {
+      "do": "brush with egg; stab 3 times; bake until puffy and browned",
+      "from": [
+        {
+          "do": "tip into a roasting dish; cover completely with pastry",
+          "from": [
+            {
+              "do": "combine: your pie filling",
+              "from": [
+                {
+                  "do": "pull off all the meat; mix with the veg",
+                  "from": [
+                    "**1** whole poached chicken, lifted out",
+                    "Cooked veg, from the frying pan"
+                  ]
+                },
+                {
+                  "do": "low heat; whisk in",
+                  "from": [
+                    {
+                      "do": "whisk in a ladle at a time; reduce to a medium-thick gravy",
+                      "from": [
+                        {
+                          "do": "melt the butter; whisk in the flour until gloopy",
+                          "from": [
+                            "**3 tbsp** butter",
+                            "**3 tbsp** plain flour"
+                          ]
+                        },
+                        "Reserved chicken stock"
+                      ]
+                    },
+                    "**1 big tbsp** crème fraîche",
+                    "**¼ slice** lemon: juice and a little zest",
+                    "**1 tsp** garlic granules",
+                    "**A sprinkle** dried thyme",
+                    "Salt, pepper and a small pinch of MSG"
+                  ]
+                },
+                "Chorizo, prepared",
+                "Fresh parsley, chopped"
+              ]
+            },
+            "Puff pastry"
+          ]
+        },
+        "**1** egg, whisked"
+      ]
+    }
+  },
   "credit": "Adapted from @tahini_dirtbag"
 }

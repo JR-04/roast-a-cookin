@@ -47,5 +47,31 @@
       ]
     }
   ],
+  "card": {
+    "steps": {
+      "do": "taste, adjust and serve",
+      "from": [
+        {
+          "do": "fold together",
+          "from": [
+            {
+              "do": "mix the dressing",
+              "from": [
+                "Equal parts sour cream & mayo",
+                "The juice of a whole lime",
+                "Fresh grated garlic",
+                "Salt, pepper, paprika and tajin"
+              ]
+            },
+            "Fire roasted corn",
+            "Freshly grated parmesan",
+            "Red onion or shallot",
+            "Coriander",
+            "Jalapeño"
+          ]
+        }
+      ]
+    }
+  },
   "credit": "Adapted from Kristina King on TikTok"
 }

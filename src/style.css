@@ -2010,13 +2010,227 @@ html:not(.has-timers) .cook {
   .drawer {
     display: none;
   }
-  .cook-start {
+  .cook-start,
+  .card-open {
     max-width: 360px;
   }
   .rside {
     top: calc(64px + var(--tb));
     max-height: calc(100vh - 80px - var(--tb));
   }
+}
+
+/* ------------------------------------------ recipe card (card.ts) */
+
+.card-open {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  height: 46px;
+  margin: 0 0 6px;
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  font: 600 14px/1 var(--head);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.card-open .icon {
+  width: 18px;
+  height: 18px;
+}
+
+.cardview {
+  position: fixed;
+  inset: var(--tb) 0 0 0;
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg) var(--paper);
+  color: var(--ink);
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+}
+html:not(.has-timers) .cardview {
+  padding-top: env(safe-area-inset-top);
+}
+.cardview-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px var(--pad);
+}
+.cardview .cook-icon {
+  background: var(--panel);
+  color: var(--ink);
+}
+.cardview-label {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font: 600 14px/1 var(--head);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+@media (max-width: 440px) {
+  /* Phones: the card's own title says what it is, and the share button needs the room */
+  .cardview-label {
+    visibility: hidden;
+  }
+}
+.cardview-share {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 44px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--terra-strong);
+  color: var(--on-terra);
+  font: 600 13px/1 var(--head);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.cardview-share:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.cardview-share .icon {
+  width: 18px;
+  height: 18px;
+}
+.cardview-body {
+  flex: 1;
+  overflow: auto;
+  padding: 6px var(--pad) 28px;
+  overscroll-behavior: contain;
+}
+.cardview-hint {
+  margin: 0;
+  padding: 10px var(--pad) calc(12px + env(safe-area-inset-bottom));
+  border-top: 1px solid var(--rule);
+  font-size: 14px;
+  font-style: italic;
+  color: var(--muted);
+  text-align: center;
+}
+
+/* The card itself: on screen it follows the phone's light or dark mode */
+.card-sheet {
+  width: max-content;
+  min-width: 100%;
+  padding: 18px 18px 14px;
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  box-shadow: var(--shadow);
+  color: var(--ink);
+  font: 400 15px/1.35 var(--serif);
+}
+.card-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 16px;
+  margin: 0 0 12px;
+}
+.card-title {
+  margin: 0;
+  font: 600 22px/1.1 var(--head);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.card-meta {
+  margin: 0;
+  font: 500 13px/1 var(--head);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.card-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 2.5px solid var(--terra);
+}
+.card-table td {
+  padding: 6px 9px;
+  border: 1.5px solid var(--terra);
+  vertical-align: middle;
+}
+.card-table td > div {
+  max-width: 7.5em;
+  margin: 0 auto;
+}
+.card-table .c-ing > div {
+  max-width: 13em;
+  margin: 0;
+}
+.card-table .c-step {
+  text-align: center;
+  font-style: italic;
+}
+.card-table .c-wide {
+  text-align: center;
+  background: var(--panel);
+}
+.card-table .c-wide > div {
+  max-width: none;
+}
+.card-table strong {
+  font-weight: 700;
+  font-style: normal;
+}
+.card-foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 16px;
+  margin-top: 10px;
+  font-size: 13px;
+  font-style: italic;
+  color: var(--muted);
+}
+.card-brand {
+  font: 500 12px/1.4 var(--head);
+  font-style: normal;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+/* The picture always uses the light colours, whatever the phone is set to */
+.card-offscreen {
+  position: fixed;
+  top: 0;
+  left: -10000px;
+  pointer-events: none;
+}
+.card-sheet.card-print {
+  --card: #fffaf4;
+  --panel: #f6ede3;
+  --ink: #2b211c;
+  --muted: #75665c;
+  --rule: #e3d5c6;
+  --accent: #9c3f24;
+  --terra: #c4623a;
+  min-width: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 24px;
+  font-size: 16px;
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -33,5 +33,24 @@
       ]
     }
   ],
+  "card": {
+    "steps": {
+      "do": "sprinkle over; serve",
+      "from": [
+        {
+          "do": "mix; marinate about 30 min; taste and adjust",
+          "from": [
+            "**6** vine tomatoes, deseeded, small dice",
+            "**1** white onion, small dice, rinsed",
+            "**45g** coriander, chiffonade",
+            "Juice of **1** lime",
+            "**2** chilli peppers, minced",
+            "**5g** kosher salt"
+          ]
+        },
+        "Chiltepín chilli powder *(optional)*"
+      ]
+    }
+  },
   "credit": "Adapted from jonathanzaragoza.com"
 }

@@ -87,7 +87,7 @@ for (const file of recipeFiles) {
 
   checkKeys(rel, r, [
     'id', 'title', 'category', 'order', 'tagline', 'blurb', 'facts', 'photo', 'photoAlt',
-    'timeline', 'ingredients', 'kit', 'notes', 'sections', 'credit',
+    'timeline', 'ingredients', 'kit', 'notes', 'sections', 'card', 'credit',
   ]);
 
   // id must match the file name, so links and saved favourites stay stable
@@ -225,6 +225,63 @@ for (const file of recipeFiles) {
       }
     });
   });
+
+  if (r.card !== undefined) checkCard(rel, r);
+}
+
+// ---- recipe cards --------------------------------------------------------
+// A card is a tree: the last step holds the steps before it, down to the ingredients on the left.
+// (function declarations, because the recipe loop above calls them before this point in the file)
+function firstBold(s) {
+  return s.match(/^\s*\*\*(.+?)\*\*/)?.[1].trim().toLowerCase();
+}
+
+function checkCard(rel, r) {
+  const w = `${rel} "card"`;
+  if (!checkObject(w, r.card)) return;
+  checkKeys(w, r.card, ['before', 'steps', 'after']);
+  checkTextList(`${w} "before"`, r.card.before, { required: false });
+  checkTextList(`${w} "after"`, r.card.after, { required: false });
+
+  // Amounts written on the card must be amounts from the ingredients list, so the two can't drift apart.
+  const amounts = new Set();
+  if (Array.isArray(r.ingredients)) {
+    for (const g of r.ingredients) {
+      for (const i of g?.items ?? []) {
+        if (typeof i === 'string') for (const m of i.matchAll(/\*\*(.+?)\*\*/g)) amounts.add(m[1].trim().toLowerCase());
+      }
+    }
+  }
+  let ingredientsOnCard = 0;
+
+  // Returns how many columns of steps this box needs (0 for an ingredient)
+  function walk(item, where) {
+    if (typeof item === 'string') {
+      checkText(where, item);
+      ingredientsOnCard++;
+      const a = firstBold(item);
+      if (a && !amounts.has(a)) {
+        errors.push(`${where}: the amount "${a}" isn't in this recipe's ingredients. Make the card match the ingredients list.`);
+      }
+      return 0;
+    }
+    if (!checkObject(where, item)) return 0;
+    checkKeys(where, item, ['do', 'from']);
+    checkText(`${where} "do"`, item.do);
+    if (!isArr(item.from)) {
+      errors.push(`${where}: "from" should list the ingredients or steps that go into "${item.do ?? 'this step'}".`);
+      return 1;
+    }
+    return 1 + Math.max(...item.from.map((x, i) => walk(x, `${where} › ${i + 1}`)));
+  }
+
+  if (r.card.steps === undefined || Array.isArray(r.card.steps)) {
+    errors.push(`${w}: needs "steps": the last step, e.g. { "do": "bake 55 min", "from": [ … ] }.`);
+    return;
+  }
+  const columns = walk(r.card.steps, `${w} steps`);
+  if (columns > 8) warnings.push(`${w} is ${columns} steps wide, which is hard to read on a phone. Try joining some steps.`);
+  if (ingredientsOnCard === 0) errors.push(`${w}: has no ingredients.`);
 }
 
 // ---- images nobody uses (just a heads-up) ---------------------------------

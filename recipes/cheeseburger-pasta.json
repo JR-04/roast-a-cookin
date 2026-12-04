@@ -39,5 +39,43 @@
         "**Finish.** Add copious amounts of grated cheese and mix."
       ]
     }
-  ]
+  ],
+  "card": {
+    "steps": {
+      "do": "stir in the cheese",
+      "from": [
+        {
+          "do": "add pasta and water; cover, simmer low until absorbed",
+          "from": [
+            {
+              "do": "cover with stock; bring to a simmer",
+              "from": [
+                {
+                  "do": "drain the fat; mix in",
+                  "from": [
+                    {
+                      "do": "brown well, not grey; season",
+                      "from": [
+                        "**750g** beef mince",
+                        "Salt and pepper"
+                      ]
+                    },
+                    "Mustard",
+                    "Ketchup",
+                    "Pickle juice",
+                    "Garlic salt",
+                    "**A healthy squirt** of tomato purée"
+                  ]
+                },
+                "Beef broth or stock"
+              ]
+            },
+            "Pasta *(eyeball it)*",
+            "Water"
+          ]
+        },
+        "Grated cheese, **copious amounts**"
+      ]
+    }
+  }
 }

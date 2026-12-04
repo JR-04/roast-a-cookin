@@ -22,6 +22,10 @@ English, and when they need to decide something, show options (with mockups for 
   mince). Keep amounts as the source wrote them; the app converts units. Keep recipe titles as named.
 - Always keep the source credit. Use `**bold**` and `*italic*` only, never HTML.
 - A "Serves"/"Makes" fact with a single number counts servings one by one. A range ("4 to 6") scales in batches.
+- **Every recipe has a `card`** (the recipe card table; format in README.md). When adding a recipe, write its card;
+  when changing ingredients or steps, update the card to match. Card ingredients start with the same bold amount as
+  the ingredients list (the check enforces this), every ingredient appears once, steps are short and lower-case, and
+  consecutive steps are joined to keep it to about 6 columns.
 
 ## The app
 
@@ -29,7 +33,8 @@ Vite + plain TypeScript, with no framework and no server. `npm run dev` runs it,
 (with `sw.js` for offline use), and `npm run prototype` builds a one-file copy for sharing as a Claude artifact.
 
 - **Screens:** `src/home.ts`, `recipe.ts`, `cook.ts`, `shopping.ts`, `setup.ts`, switched by `main.ts` on the address
-  (`#<recipe-id>`, `#shopping-list`, `#photo-setup`).
+  (`#<recipe-id>`, `#shopping-list`, `#photo-setup`). The recipe card (`src/card.ts`) opens over the recipe page;
+  its picture is made with the `html-to-image` package.
 - **Amounts:** servings and the Metric/US switch are in `src/amounts.ts`.
 - **Saved on the phone:** `src/prefs.ts` (favourites, notes, cooked history, ratings, units, servings, shopping list,
   photo key), `ticks.ts`, `timers.ts`. Keep all saving in these, so syncing between devices can be added later.

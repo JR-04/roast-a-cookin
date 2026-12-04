@@ -41,5 +41,48 @@
         "**Serve** with Parmesan on top."
       ]
     }
-  ]
+  ],
+  "card": {
+    "steps": {
+      "do": "mix through; serve topped with Parmesan",
+      "from": [
+        {
+          "do": "stir in",
+          "from": [
+            {
+              "do": "add; simmer 10 min",
+              "from": [
+                {
+                  "do": "add; cook 30 sec, then the purée 1 min",
+                  "from": [
+                    {
+                      "do": "brown the beef, then add the onion until soft",
+                      "from": [
+                        "**500g** minced beef",
+                        "**1** onion, diced"
+                      ]
+                    },
+                    "**4** garlic cloves, minced",
+                    "**1 tbsp** smoked paprika",
+                    "**1 tbsp** tomato purée"
+                  ]
+                },
+                "**1 x 400g** tin of chopped tomatoes",
+                "**150ml** beef stock"
+              ]
+            },
+            "**150g** mascarpone",
+            "**40g** Parmesan, grated",
+            "**10g** parsley, chopped"
+          ]
+        },
+        {
+          "do": "cook while the sauce simmers",
+          "from": [
+            "**400g** rigatoni"
+          ]
+        }
+      ]
+    }
+  }
 }
